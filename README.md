@@ -8,3 +8,5 @@ Node.js 有一些基础了解，但实际后端项目经验比较少。数据库
 只遮挡背景颜色或装饰 不调整布局
 遮挡右上角一个按钮 只调整按钮或按钮组
 遮挡整排重要操作 调整这一排的可用宽度
+
+https://reactnavigation.org/blog/2026/11/28/problem-of-safe-areas/

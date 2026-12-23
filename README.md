@@ -32,3 +32,7 @@ TR App – Liquid Glass POC 验证总结
 * 页面生命周期、导航跳转、Safe Area、业务状态及重复请求等兼容性验证。
 
 目前 POC 已初步验证核心技术方案的可行性，具体开发工作量需结合最终需求进一步评估。
+
+
+
+本次 Native Tab POC 主要改动集中在 jc-navigator 和 BasicApp 的 RN 层，复用现有原生导航库及 Duo 适配能力，核心导航功能无需额外开发 Native Bridge。
